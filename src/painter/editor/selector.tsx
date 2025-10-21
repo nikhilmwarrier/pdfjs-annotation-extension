@@ -312,6 +312,8 @@ export class Selector {
                         transformer.getLayer()?.batchDraw();
                         fadeIn();
                     } catch { }
+
+                    groupTween.destroy()
                 }
             });
             groupTween.play();
@@ -337,6 +339,7 @@ export class Selector {
                         }
                     } catch { }
 
+                    groupTween.destroy()
                 }
             });
             groupTween.play();
@@ -407,6 +410,7 @@ export class Selector {
                     }
                 })
                 transformer.nodes([])
+                transformer.destroy()
             }
         })
         this.transformerStore.clear()
